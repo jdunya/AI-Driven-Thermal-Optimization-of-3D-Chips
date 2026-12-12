@@ -227,7 +227,7 @@ interquartile range at each step; zero means no feasible design found yet.
 | Gradio thermal explorer | [`scripts/demo.py`](scripts/demo.py), hosted entry point [`app.py`](app.py) |
 | Presentation | [Final slides](presentation/Dunya_Jayden_AI4Semi_Final_Project.pptx) |
 
-Hosted demo: **[add link here, or write "none yet"]**
+Hosted demo: **[3D Chip Thermal Explorer](https://ai-driven-thermal-optimization-of-3d.onrender.com/)**. It runs on Render's free tier, so the first load after idle can take about a minute.
 
 ## Reproduce the results
 
@@ -255,9 +255,12 @@ the refined FEM checkbox enabled to see memory cross its study limit. The
 app binds to localhost and does not create a public link.
 
 ## Host the demo (Render)
+The demo is deployed from this repository as a Render web service on the free tier.
 
-
+- Build command: `pip install -r requirements.txt`
+- Start command: `python app.py`
+- Environment variables: `GRADIO_SERVER_NAME=0.0.0.0`, `GRADIO_SERVER_PORT=10000`, `PYTHON_VERSION=3.12.3`
 
 ## AI assistance disclosure
 
-I used AI as a helper on this project. It helped me brainstorm approaches, find and check related-work sources, organize and debug the code, helped with visualizing the results, prepare presentation notes and Q&A practice, and review my report for errors. I designed the project, (ran the experiments, wrote the report text), and checked the results myself, and I can explain every part of the work.
+I used AI as a helper on this project. It helped me brainstorm approaches, find and check related-work sources, organize and debug the code, visualize the results, prepare presentation notes and Q&A practice, and review my report for errors. I designed the project, (ran the experiments, wrote the report text), and checked the results myself, and I can explain every part of the work.
