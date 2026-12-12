@@ -1,0 +1,1225 @@
+{
+  "dataset_sha256": "3f8a29d3833fbba62228167361d9b00bd3e112816a99dd936b7783baab7d2d58",
+  "candidate_count": 8400,
+  "seeds": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031,
+    2032,
+    2033,
+    2034,
+    2035
+  ],
+  "initial_count": 4,
+  "budget_per_trial": 16,
+  "limits_c": [
+    95.0,
+    85.0
+  ],
+  "corner_reference": {
+    "power_w": 51,
+    "next_power_w": 52,
+    "temperatures_c": [
+      83.06483735897967,
+      84.4646651056571
+    ],
+    "next_temperatures_c": [
+      83.93454618697706,
+      85.32052638641397
+    ]
+  },
+  "summary": {
+    "random": {
+      "verified_trials": 9,
+      "median_verified_w": 31.0,
+      "best_verified_w": 36.0,
+      "refined_verification_checks": 9,
+      "violations_total": 127
+    },
+    "power_only": {
+      "verified_trials": 7,
+      "median_verified_w": 23.0,
+      "best_verified_w": 34.0,
+      "refined_verification_checks": 7,
+      "violations_total": 149
+    },
+    "bayesian": {
+      "verified_trials": 10,
+      "median_verified_w": 51.0,
+      "best_verified_w": 51.0,
+      "refined_verification_checks": 10,
+      "violations_total": 136
+    }
+  },
+  "trials": [
+    {
+      "seed": 2026,
+      "method": "random",
+      "trace_w": [
+        null,
+        null,
+        null,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        33.0,
+        33.0,
+        33.0,
+        33.0,
+        33.0,
+        33.0,
+        33.0,
+        33.0
+      ],
+      "violations": 13,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 33.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 50.0,
+          "tim_conductivity_w_mk": 4.0,
+          "convection_coefficient_w_m2k": 20000.0
+        },
+        "nominal_c": [
+          73.68459942871971,
+          75.21070876140442
+        ],
+        "refined_c": [
+          73.67267811010885,
+          75.21697587021094
+        ]
+      }
+    },
+    {
+      "seed": 2026,
+      "method": "power_only",
+      "trace_w": [
+        null,
+        null,
+        null,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0
+      ],
+      "violations": 15,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 23.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 50.0,
+          "tim_conductivity_w_mk": 7.0,
+          "convection_coefficient_w_m2k": 10000.0
+        },
+        "nominal_c": [
+          81.40369409788491,
+          83.14274059247828
+        ],
+        "refined_c": [
+          81.38338293174905,
+          83.13154017288781
+        ]
+      }
+    },
+    {
+      "seed": 2026,
+      "method": "bayesian",
+      "trace_w": [
+        null,
+        null,
+        null,
+        23.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0
+      ],
+      "violations": 14,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 51.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 50.0,
+          "tim_conductivity_w_mk": 8.0,
+          "convection_coefficient_w_m2k": 20000.0
+        },
+        "nominal_c": [
+          83.11881040038315,
+          84.49587538900715
+        ],
+        "refined_c": [
+          83.06483735897967,
+          84.4646651056571
+        ]
+      }
+    },
+    {
+      "seed": 2027,
+      "method": "random",
+      "trace_w": [
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        24.0,
+        24.0
+      ],
+      "violations": 14,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 24.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 100.0,
+          "tim_conductivity_w_mk": 7.0,
+          "convection_coefficient_w_m2k": 15000.0
+        },
+        "nominal_c": [
+          73.5134096207089,
+          75.15694716618589
+        ],
+        "refined_c": [
+          73.51146357061043,
+          75.16817635828488
+        ]
+      }
+    },
+    {
+      "seed": 2027,
+      "method": "power_only",
+      "trace_w": [
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0
+      ],
+      "violations": 15,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 20.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 100.0,
+          "tim_conductivity_w_mk": 7.0,
+          "convection_coefficient_w_m2k": 10000.0
+        },
+        "nominal_c": [
+          82.16227669004428,
+          83.86768977729878
+        ],
+        "refined_c": [
+          82.16206450342469,
+          83.8785049118083
+        ]
+      }
+    },
+    {
+      "seed": 2027,
+      "method": "bayesian",
+      "trace_w": [
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0
+      ],
+      "violations": 14,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 51.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 50.0,
+          "tim_conductivity_w_mk": 8.0,
+          "convection_coefficient_w_m2k": 20000.0
+        },
+        "nominal_c": [
+          83.11881040038315,
+          84.49587538900715
+        ],
+        "refined_c": [
+          83.06483735897967,
+          84.4646651056571
+        ]
+      }
+    },
+    {
+      "seed": 2028,
+      "method": "random",
+      "trace_w": [
+        null,
+        null,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0
+      ],
+      "violations": 14,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 30.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 75.0,
+          "tim_conductivity_w_mk": 3.0,
+          "convection_coefficient_w_m2k": 20000.0
+        },
+        "nominal_c": [
+          81.55363323490968,
+          82.90639084073706
+        ],
+        "refined_c": [
+          81.58428210131586,
+          82.95828101595686
+        ]
+      }
+    },
+    {
+      "seed": 2028,
+      "method": "power_only",
+      "trace_w": [
+        null,
+        null,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "violations": 15,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 16.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 125.0,
+          "tim_conductivity_w_mk": 6.0,
+          "convection_coefficient_w_m2k": 12500.0
+        },
+        "nominal_c": [
+          72.51206978296631,
+          74.23060900133282
+        ],
+        "refined_c": [
+          72.52527758264762,
+          74.25377161017468
+        ]
+      }
+    },
+    {
+      "seed": 2028,
+      "method": "bayesian",
+      "trace_w": [
+        null,
+        null,
+        16.0,
+        16.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0
+      ],
+      "violations": 14,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 51.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 50.0,
+          "tim_conductivity_w_mk": 8.0,
+          "convection_coefficient_w_m2k": 20000.0
+        },
+        "nominal_c": [
+          83.11881040038315,
+          84.49587538900715
+        ],
+        "refined_c": [
+          83.06483735897967,
+          84.4646651056571
+        ]
+      }
+    },
+    {
+      "seed": 2029,
+      "method": "random",
+      "trace_w": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        36.0,
+        36.0,
+        36.0,
+        36.0
+      ],
+      "violations": 12,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 36.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 50.0,
+          "tim_conductivity_w_mk": 8.0,
+          "convection_coefficient_w_m2k": 15000.0
+        },
+        "nominal_c": [
+          79.70700308800338,
+          81.2785514509589
+        ],
+        "refined_c": [
+          79.67018267533132,
+          81.25482756823669
+        ]
+      }
+    },
+    {
+      "seed": 2029,
+      "method": "power_only",
+      "trace_w": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "violations": 16,
+      "verification_checks": 0,
+      "verified": null
+    },
+    {
+      "seed": 2029,
+      "method": "bayesian",
+      "trace_w": [
+        null,
+        null,
+        null,
+        null,
+        20.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0
+      ],
+      "violations": 14,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 51.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 50.0,
+          "tim_conductivity_w_mk": 8.0,
+          "convection_coefficient_w_m2k": 20000.0
+        },
+        "nominal_c": [
+          83.11881040038315,
+          84.49587538900715
+        ],
+        "refined_c": [
+          83.06483735897967,
+          84.4646651056571
+        ]
+      }
+    },
+    {
+      "seed": 2030,
+      "method": "random",
+      "trace_w": [
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0
+      ],
+      "violations": 13,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 34.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 50.0,
+          "tim_conductivity_w_mk": 7.0,
+          "convection_coefficient_w_m2k": 15000.0
+        },
+        "nominal_c": [
+          78.53958351233507,
+          80.12657705579738
+        ],
+        "refined_c": [
+          78.5077223939773,
+          80.10799840747387
+        ]
+      }
+    },
+    {
+      "seed": 2030,
+      "method": "power_only",
+      "trace_w": [
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        34.0
+      ],
+      "violations": 14,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 34.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 50.0,
+          "tim_conductivity_w_mk": 7.0,
+          "convection_coefficient_w_m2k": 15000.0
+        },
+        "nominal_c": [
+          78.53958351233507,
+          80.12657705579738
+        ],
+        "refined_c": [
+          78.5077223939773,
+          80.10799840747387
+        ]
+      }
+    },
+    {
+      "seed": 2030,
+      "method": "bayesian",
+      "trace_w": [
+        34.0,
+        34.0,
+        34.0,
+        34.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0
+      ],
+      "violations": 13,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 51.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 50.0,
+          "tim_conductivity_w_mk": 8.0,
+          "convection_coefficient_w_m2k": 20000.0
+        },
+        "nominal_c": [
+          83.11881040038315,
+          84.49587538900715
+        ],
+        "refined_c": [
+          83.06483735897967,
+          84.4646651056571
+        ]
+      }
+    },
+    {
+      "seed": 2031,
+      "method": "random",
+      "trace_w": [
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        36.0,
+        36.0,
+        36.0,
+        36.0,
+        36.0,
+        36.0
+      ],
+      "violations": 9,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 36.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 150.0,
+          "tim_conductivity_w_mk": 8.0,
+          "convection_coefficient_w_m2k": 20000.0
+        },
+        "nominal_c": [
+          82.98162602413419,
+          84.32522860803942
+        ],
+        "refined_c": [
+          82.99590969164211,
+          84.36399132276279
+        ]
+      }
+    },
+    {
+      "seed": 2031,
+      "method": "power_only",
+      "trace_w": [
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0
+      ],
+      "violations": 14,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 28.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 75.0,
+          "tim_conductivity_w_mk": 4.0,
+          "convection_coefficient_w_m2k": 17500.0
+        },
+        "nominal_c": [
+          77.47735928626201,
+          78.97752382445276
+        ],
+        "refined_c": [
+          77.4888528273625,
+          79.00639911925504
+        ]
+      }
+    },
+    {
+      "seed": 2031,
+      "method": "bayesian",
+      "trace_w": [
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0
+      ],
+      "violations": 13,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 51.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 50.0,
+          "tim_conductivity_w_mk": 8.0,
+          "convection_coefficient_w_m2k": 20000.0
+        },
+        "nominal_c": [
+          83.11881040038315,
+          84.49587538900715
+        ],
+        "refined_c": [
+          83.06483735897967,
+          84.4646651056571
+        ]
+      }
+    },
+    {
+      "seed": 2032,
+      "method": "random",
+      "trace_w": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0
+      ],
+      "violations": 15,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 23.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 75.0,
+          "tim_conductivity_w_mk": 5.0,
+          "convection_coefficient_w_m2k": 20000.0
+        },
+        "nominal_c": [
+          65.49563573544276,
+          67.16051679771982
+        ],
+        "refined_c": [
+          65.49493089712138,
+          67.17309609105769
+        ]
+      }
+    },
+    {
+      "seed": 2032,
+      "method": "power_only",
+      "trace_w": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "violations": 16,
+      "verification_checks": 0,
+      "verified": null
+    },
+    {
+      "seed": 2032,
+      "method": "bayesian",
+      "trace_w": [
+        null,
+        null,
+        null,
+        null,
+        23.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0
+      ],
+      "violations": 14,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 51.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 50.0,
+          "tim_conductivity_w_mk": 8.0,
+          "convection_coefficient_w_m2k": 20000.0
+        },
+        "nominal_c": [
+          83.11881040038315,
+          84.49587538900715
+        ],
+        "refined_c": [
+          83.06483735897967,
+          84.4646651056571
+        ]
+      }
+    },
+    {
+      "seed": 2033,
+      "method": "random",
+      "trace_w": [
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0
+      ],
+      "violations": 10,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 31.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 50.0,
+          "tim_conductivity_w_mk": 4.0,
+          "convection_coefficient_w_m2k": 15000.0
+        },
+        "nominal_c": [
+          80.4124953186178,
+          81.95598318506404
+        ],
+        "refined_c": [
+          80.4025536215978,
+          81.96246334208064
+        ]
+      }
+    },
+    {
+      "seed": 2033,
+      "method": "power_only",
+      "trace_w": [
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        31.0
+      ],
+      "violations": 13,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 31.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 50.0,
+          "tim_conductivity_w_mk": 4.0,
+          "convection_coefficient_w_m2k": 15000.0
+        },
+        "nominal_c": [
+          80.4124953186178,
+          81.95598318506404
+        ],
+        "refined_c": [
+          80.4025536215978,
+          81.96246334208064
+        ]
+      }
+    },
+    {
+      "seed": 2033,
+      "method": "bayesian",
+      "trace_w": [
+        31.0,
+        31.0,
+        31.0,
+        31.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0
+      ],
+      "violations": 12,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 51.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 50.0,
+          "tim_conductivity_w_mk": 8.0,
+          "convection_coefficient_w_m2k": 20000.0
+        },
+        "nominal_c": [
+          83.11881040038315,
+          84.49587538900715
+        ],
+        "refined_c": [
+          83.06483735897967,
+          84.4646651056571
+        ]
+      }
+    },
+    {
+      "seed": 2034,
+      "method": "random",
+      "trace_w": [
+        null,
+        null,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        29.0,
+        29.0,
+        29.0,
+        29.0,
+        29.0,
+        29.0,
+        29.0,
+        29.0,
+        29.0
+      ],
+      "violations": 11,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 29.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 75.0,
+          "tim_conductivity_w_mk": 7.0,
+          "convection_coefficient_w_m2k": 15000.0
+        },
+        "nominal_c": [
+          76.44743540656168,
+          78.05660201343358
+        ],
+        "refined_c": [
+          76.4319865202769,
+          78.0552114438014
+        ]
+      }
+    },
+    {
+      "seed": 2034,
+      "method": "power_only",
+      "trace_w": [
+        null,
+        null,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0,
+        23.0
+      ],
+      "violations": 15,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 23.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 75.0,
+          "tim_conductivity_w_mk": 3.0,
+          "convection_coefficient_w_m2k": 15000.0
+        },
+        "nominal_c": [
+          80.05867469990233,
+          81.56753146506179
+        ],
+        "refined_c": [
+          80.08414615340604,
+          81.60752729065263
+        ]
+      }
+    },
+    {
+      "seed": 2034,
+      "method": "bayesian",
+      "trace_w": [
+        null,
+        null,
+        23.0,
+        23.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0
+      ],
+      "violations": 14,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 51.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 50.0,
+          "tim_conductivity_w_mk": 8.0,
+          "convection_coefficient_w_m2k": 20000.0
+        },
+        "nominal_c": [
+          83.11881040038315,
+          84.49587538900715
+        ],
+        "refined_c": [
+          83.06483735897967,
+          84.4646651056571
+        ]
+      }
+    },
+    {
+      "seed": 2035,
+      "method": "random",
+      "trace_w": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "violations": 16,
+      "verification_checks": 0,
+      "verified": null
+    },
+    {
+      "seed": 2035,
+      "method": "power_only",
+      "trace_w": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "violations": 16,
+      "verification_checks": 0,
+      "verified": null
+    },
+    {
+      "seed": 2035,
+      "method": "bayesian",
+      "trace_w": [
+        null,
+        null,
+        null,
+        null,
+        24.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0,
+        51.0
+      ],
+      "violations": 14,
+      "verification_checks": 1,
+      "verified": {
+        "design": {
+          "logic_power_w": 51.0,
+          "memory_power_w": 20.0,
+          "tim_thickness_um": 50.0,
+          "tim_conductivity_w_mk": 8.0,
+          "convection_coefficient_w_m2k": 20000.0
+        },
+        "nominal_c": [
+          83.11881040038315,
+          84.49587538900715
+        ],
+        "refined_c": [
+          83.06483735897967,
+          84.4646651056571
+        ]
+      }
+    }
+  ]
+}

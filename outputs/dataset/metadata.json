@@ -1,0 +1,88 @@
+{
+  "seed": 2026,
+  "counts": {
+    "train": 256,
+    "validation": 64,
+    "test": 64,
+    "corner": 32,
+    "boundary": 16
+  },
+  "feasible_counts": {
+    "train": 106,
+    "validation": 27,
+    "test": 20,
+    "corner": 15,
+    "boundary": 8
+  },
+  "feature_columns": [
+    "logic_power_w",
+    "memory_power_w",
+    "tim_thickness_um",
+    "tim_conductivity_w_mk",
+    "convection_coefficient_w_m2k"
+  ],
+  "target_columns": [
+    "peak_logic_c",
+    "peak_memory_c"
+  ],
+  "feature_ranges": {
+    "logic_power_w": [
+      15.0,
+      70.0
+    ],
+    "memory_power_w": [
+      5.0,
+      25.0
+    ],
+    "tim_thickness_um": [
+      50.0,
+      150.0
+    ],
+    "tim_conductivity_w_mk": [
+      3.0,
+      8.0
+    ],
+    "convection_coefficient_w_m2k": [
+      10000.0,
+      25000.0
+    ]
+  },
+  "limits_c": {
+    "logic": 95.0,
+    "memory": 85.0
+  },
+  "stack_defaults_si": {
+    "width": 0.01,
+    "depth": 0.01,
+    "substrate_thickness": 0.0005,
+    "memory_thickness": 0.0001,
+    "bond_thickness": 2e-05,
+    "logic_thickness": 0.0001,
+    "tim_thickness": 0.0001,
+    "spreader_thickness": 0.0005,
+    "substrate_conductivity": 30.0,
+    "memory_conductivity": 130.0,
+    "bond_conductivity": 3.0,
+    "logic_conductivity": 130.0,
+    "tim_conductivity": 5.0,
+    "spreader_conductivity": 390.0,
+    "logic_power": 60.0,
+    "memory_power": 20.0,
+    "logic_active_width": 0.006,
+    "logic_active_depth": 0.006,
+    "memory_active_width": 0.008,
+    "memory_active_depth": 0.008,
+    "ambient_temperature": 298.15,
+    "convection_coefficient": 10000.0,
+    "xy_elements": 8,
+    "elements_per_layer": 2
+  },
+  "stress_case_max_mesh_delta_c": 0.16982185976189612,
+  "stress_case_mesh_disagreements_c": {},
+  "max_energy_balance_relative_error": 1.4825474181634487e-12,
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-fem": "12.0.2"
+  }
+}
