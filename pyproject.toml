@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai4semi-thermal-twin"
+version = "0.1.0"
+description = "Finite-element thermal twin for a 3D logic-on-memory stack"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "scikit-fem>=11.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "matplotlib>=3.10"]
+ml = ["scikit-learn>=1.7", "joblib>=1.4", "threadpoolctl>=3.5"]
+demo = ["gradio>=6,<7"]
+notebook = ["ipykernel>=6", "nbclient>=0.10", "nbformat>=5.10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
